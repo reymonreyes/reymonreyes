@@ -2,7 +2,7 @@
 - 👀 I’m interested in software development.
 - 🌱 I’m currently learning blazor.
 - 💞️ I’m looking to collaborate on any project.
-- I'm looking for part-time development work.
+- I'm open for development work.
 - 📫 You can reach me via my email elmoe01(at)gmail.com
 
 <!---
